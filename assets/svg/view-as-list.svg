@@ -1,0 +1,10 @@
+<svg width="15" height="16" viewBox="0 0 15 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="path-1-inside-1_1808_29657" fill="white">
+<rect y="0.5" width="15" height="11.087" rx="0.652174"/>
+</mask>
+<rect y="0.5" width="15" height="11.087" rx="0.652174" stroke="#6C7D92" stroke-width="2" mask="url(#path-1-inside-1_1808_29657)"/>
+<mask id="path-2-inside-2_1808_29657" fill="white">
+<rect y="12.2393" width="15" height="3.26087" rx="0.652174"/>
+</mask>
+<rect y="12.2393" width="15" height="3.26087" rx="0.652174" stroke="#6C7D92" stroke-width="2" mask="url(#path-2-inside-2_1808_29657)"/>
+</svg>

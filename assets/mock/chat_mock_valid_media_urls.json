@@ -1,0 +1,1432 @@
+{
+  "data": [
+    {
+      "id": "msg_automatic_welcome_001",
+      "clientMessageId": "client_automatic_welcome_001",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "សួស្តី! 😊 សូមស្វាគមន៍មកកាន់សណ្ឋាគារ G Mekong Hotel។ តើមានអ្វីដែលយើងអាចជួយអ្នកបាន?",
+      "createdAt": "2025-03-14T10:25:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "isAutomatic": true,
+      "sender": {
+        "id": "user_002",
+        "username": "g_mekong_hotel",
+        "displayName": "G Mekong Hotel",
+        "avatarUrl": null
+      },
+      "attachments": [],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_last_year_003",
+      "clientMessageId": "client_last_year_003",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Testing another month from 2025.",
+      "createdAt": "2025-03-14T10:30:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_002",
+        "username": "sokha",
+        "displayName": "Sokha",
+        "avatarUrl": null
+      },
+      "attachments": [],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_last_year_001",
+      "clientMessageId": "client_last_year_001",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Hey, long time no see 👋",
+      "createdAt": "2025-08-22T02:00:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_002",
+        "username": "sokha",
+        "displayName": "Sokha",
+        "avatarUrl": null
+      },
+      "attachments": [],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_last_year_002",
+      "clientMessageId": "client_last_year_002",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "Yeah haha, this message is from last year.",
+      "createdAt": "2025-08-22T02:05:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_001",
+        "username": "bunleng",
+        "displayName": "Bunleng",
+        "avatarUrl": null
+      },
+      "attachments": [],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_year_boundary_001",
+      "clientMessageId": "client_year_boundary_001",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "Last message of 2025 🎆",
+      "createdAt": "2025-12-31T16:59:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_001",
+        "username": "bunleng",
+        "displayName": "Bunleng",
+        "avatarUrl": null
+      },
+      "attachments": [],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_year_boundary_002",
+      "clientMessageId": "client_year_boundary_002",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Happy New Year 2026 🎉",
+      "createdAt": "2025-12-31T17:01:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_002",
+        "username": "sokha",
+        "displayName": "Sokha",
+        "avatarUrl": null
+      },
+      "attachments": [],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_history_001",
+      "clientMessageId": "client_history_001",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "Are we still meeting this weekend?",
+      "createdAt": "2026-08-15T02:00:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_002",
+      "clientMessageId": "client_history_002",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Yes, Saturday morning works for me.",
+      "createdAt": "2026-08-15T02:04:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_003",
+      "clientMessageId": "client_history_003",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "Great, I will send the location later.",
+      "createdAt": "2026-08-15T02:07:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_004",
+      "clientMessageId": "client_history_004",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Sounds good 👍",
+      "createdAt": "2026-08-15T02:09:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_005",
+      "clientMessageId": "client_history_005",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Have you tried the new coffee shop?",
+      "createdAt": "2026-08-16T03:10:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_006",
+      "clientMessageId": "client_history_006",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "Not yet. Is it near the riverside?",
+      "createdAt": "2026-08-16T03:13:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_007",
+      "clientMessageId": "client_history_007",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Yes, right across from the night market.",
+      "createdAt": "2026-08-16T03:16:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_008",
+      "clientMessageId": "client_history_008",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "Let us check it out tomorrow.",
+      "createdAt": "2026-08-16T03:20:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_009",
+      "clientMessageId": "client_history_009",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "I pushed the latest chat changes.",
+      "createdAt": "2026-08-17T05:30:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_010",
+      "clientMessageId": "client_history_010",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Nice. I will review them after lunch.",
+      "createdAt": "2026-08-17T05:34:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_011",
+      "clientMessageId": "client_history_011",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "Please check the message spacing too.",
+      "createdAt": "2026-08-17T05:38:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_012",
+      "clientMessageId": "client_history_012",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Sure, I added it to my checklist.",
+      "createdAt": "2026-08-17T05:42:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_013",
+      "clientMessageId": "client_history_013",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "The weather looks great today.",
+      "createdAt": "2026-08-18T01:15:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_014",
+      "clientMessageId": "client_history_014",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "Perfect for a walk by the river.",
+      "createdAt": "2026-08-18T01:18:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_015",
+      "clientMessageId": "client_history_015",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Want to go around five?",
+      "createdAt": "2026-08-18T01:22:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_016",
+      "clientMessageId": "client_history_016",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "Five works. See you then.",
+      "createdAt": "2026-08-18T01:25:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_017",
+      "clientMessageId": "client_history_017",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "Did the image upload finish?",
+      "createdAt": "2026-08-19T07:00:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_018",
+      "clientMessageId": "client_history_018",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Yes, it is showing correctly now.",
+      "createdAt": "2026-08-19T07:04:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_019",
+      "clientMessageId": "client_history_019",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "Great, what about the video preview?",
+      "createdAt": "2026-08-19T07:08:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_020",
+      "clientMessageId": "client_history_020",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "That is next on my list.",
+      "createdAt": "2026-08-19T07:11:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_021",
+      "clientMessageId": "client_history_021",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "I found one issue with the top padding.",
+      "createdAt": "2026-08-20T04:40:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_022",
+      "clientMessageId": "client_history_022",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "Does it overlap the app bar?",
+      "createdAt": "2026-08-20T04:44:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_023",
+      "clientMessageId": "client_history_023",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Only when I scroll to the oldest message.",
+      "createdAt": "2026-08-20T04:47:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_history_024",
+      "clientMessageId": "client_history_024",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "I will add a safe top inset.",
+      "createdAt": "2026-08-20T04:50:00.000Z",
+      "attachments": [],
+      "reactions": []
+    },
+    {
+      "id": "msg_001",
+      "clientMessageId": "client_001",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "Hey bro 👋",
+      "createdAt": "2026-08-21T06:00:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_001",
+        "username": "bunleng",
+        "displayName": "Bunleng",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg"
+      },
+      "attachments": [],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_002",
+      "clientMessageId": "client_002",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Check Flutter here: https://flutter.dev",
+      "createdAt": "2026-08-21T06:01:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_002",
+        "username": "sokha",
+        "displayName": "Sokha",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerEscapes.jpg"
+      },
+      "attachments": [],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_telegram_link_001",
+      "clientMessageId": "client_telegram_link_001",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "Follow Telegram news: https://t.me/telegram",
+      "createdAt": "2026-08-21T06:01:30.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_001",
+        "username": "bunleng",
+        "displayName": "Bunleng",
+        "avatarUrl": null
+      },
+      "linkPreview": {
+        "url": "https://t.me/telegram",
+        "siteName": "Telegram",
+        "title": "Telegram News",
+        "description": "The official Telegram channel for product news and updates.",
+        "imageUrl": "https://telegram.org/img/t_logo.png"
+      },
+      "attachments": [],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_003",
+      "clientMessageId": "client_003",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": null,
+      "createdAt": "2026-08-21T06:02:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_001",
+        "username": "bunleng",
+        "displayName": "Bunleng",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg"
+      },
+      "attachments": [
+        {
+          "id": "att_file_001",
+          "kind": "FILE",
+          "originalName": "dummy.pdf",
+          "mimeType": "application/pdf",
+          "size": 1015808,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:02:00.000Z",
+          "contentUrl": "https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf"
+        }
+      ],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_004",
+      "clientMessageId": "client_004",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "Here is the PDF you asked for.",
+      "createdAt": "2026-08-21T06:03:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_001",
+        "username": "bunleng",
+        "displayName": "Bunleng",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg"
+      },
+      "attachments": [
+        {
+          "id": "att_file_002",
+          "kind": "FILE",
+          "originalName": "project-document.pdf",
+          "mimeType": "application/pdf",
+          "size": 1015808,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:03:00.000Z",
+          "contentUrl": "https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf"
+        }
+      ],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_005",
+      "clientMessageId": "client_005",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Original image sent as a file",
+      "createdAt": "2026-08-21T06:04:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_002",
+        "username": "sokha",
+        "displayName": "Sokha",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerEscapes.jpg"
+      },
+      "attachments": [
+        {
+          "id": "att_image_as_file_001",
+          "kind": "FILE",
+          "originalName": "original-photo.jpg",
+          "mimeType": "image/jpeg",
+          "size": 250000,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:04:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg"
+        }
+      ],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_006",
+      "clientMessageId": "client_006",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": null,
+      "createdAt": "2026-08-21T06:05:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_001",
+        "username": "bunleng",
+        "displayName": "Bunleng",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg"
+      },
+      "attachments": [
+        {
+          "id": "att_image_001",
+          "kind": "IMAGE",
+          "originalName": "photo-1.jpg",
+          "mimeType": "image/jpeg",
+          "size": 250000,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:05:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg"
+        }
+      ],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_007",
+      "clientMessageId": "client_007",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "Nice view 😌",
+      "createdAt": "2026-08-21T06:06:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_001",
+        "username": "bunleng",
+        "displayName": "Bunleng",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg"
+      },
+      "attachments": [
+        {
+          "id": "att_image_002",
+          "kind": "IMAGE",
+          "originalName": "photo-2.jpg",
+          "mimeType": "image/jpeg",
+          "size": 240000,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:06:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerEscapes.jpg"
+        }
+      ],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_008",
+      "clientMessageId": "client_008",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": null,
+      "createdAt": "2026-08-21T06:07:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_002",
+        "username": "sokha",
+        "displayName": "Sokha",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerEscapes.jpg"
+      },
+      "attachments": [
+        {
+          "id": "att_album_img_001",
+          "kind": "IMAGE",
+          "originalName": "album-1.jpg",
+          "mimeType": "image/jpeg",
+          "size": 250000,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:07:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg"
+        },
+        {
+          "id": "att_album_img_002",
+          "kind": "IMAGE",
+          "originalName": "album-2.jpg",
+          "mimeType": "image/jpeg",
+          "size": 240000,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:07:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerEscapes.jpg"
+        },
+        {
+          "id": "att_album_img_003",
+          "kind": "IMAGE",
+          "originalName": "album-3.jpg",
+          "mimeType": "image/jpeg",
+          "size": 230000,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:07:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerFun.jpg"
+        },
+        {
+          "id": "att_album_img_004",
+          "kind": "IMAGE",
+          "originalName": "album-4.jpg",
+          "mimeType": "image/jpeg",
+          "size": 260000,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:07:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerJoyrides.jpg"
+        }
+      ],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_009",
+      "clientMessageId": "client_009",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Photos from yesterday 📸",
+      "createdAt": "2026-08-21T06:08:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_002",
+        "username": "sokha",
+        "displayName": "Sokha",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerEscapes.jpg"
+      },
+      "attachments": [
+        {
+          "id": "att_album_caption_001",
+          "kind": "IMAGE",
+          "originalName": "night-1.jpg",
+          "mimeType": "image/jpeg",
+          "size": 230000,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:08:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerFun.jpg"
+        },
+        {
+          "id": "att_album_caption_002",
+          "kind": "IMAGE",
+          "originalName": "night-2.jpg",
+          "mimeType": "image/jpeg",
+          "size": 260000,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:08:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerJoyrides.jpg"
+        },
+        {
+          "id": "att_album_caption_003",
+          "kind": "IMAGE",
+          "originalName": "night-3.jpg",
+          "mimeType": "image/jpeg",
+          "size": 245000,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:08:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerMeltdowns.jpg"
+        }
+      ],
+      "replyTo": null,
+      "reactions": [
+        {
+          "id": "react_001",
+          "userId": "user_001",
+          "emoji": "🔥",
+          "createdAt": "2026-08-21T06:08:30.000Z"
+        },
+        {
+          "id": "react_002",
+          "userId": "user_002",
+          "emoji": "❤️",
+          "createdAt": "2026-08-21T06:08:40.000Z"
+        }
+      ]
+    },
+    {
+      "id": "msg_010",
+      "clientMessageId": "client_010",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": null,
+      "createdAt": "2026-08-21T06:09:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_001",
+        "username": "bunleng",
+        "displayName": "Bunleng",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg"
+      },
+      "attachments": [
+        {
+          "id": "att_voice_001",
+          "kind": "VOICE",
+          "originalName": "voice-message.mp3",
+          "mimeType": "audio/mpeg",
+          "size": 160000,
+          "durationMs": 12000,
+          "waveform": [
+            2,
+            5,
+            9,
+            14,
+            22,
+            18,
+            12,
+            7,
+            16,
+            28,
+            31,
+            20,
+            11,
+            6,
+            15,
+            24,
+            19,
+            9,
+            4
+          ],
+          "createdAt": "2026-08-21T06:09:00.000Z",
+          "contentUrl": "https://github.com/mdn/webaudio-examples/blob/main/audio-analyser/viper.mp3?raw=true"
+        }
+      ],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_011",
+      "clientMessageId": "client_011",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Listen to this one",
+      "createdAt": "2026-08-21T06:10:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_002",
+        "username": "sokha",
+        "displayName": "Sokha",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerEscapes.jpg"
+      },
+      "attachments": [
+        {
+          "id": "att_voice_002",
+          "kind": "VOICE",
+          "originalName": "voice-message-2.mp3",
+          "mimeType": "audio/mpeg",
+          "size": 1000000,
+          "durationMs": 30000,
+          "waveform": [
+            4,
+            8,
+            16,
+            25,
+            30,
+            26,
+            18,
+            10,
+            6,
+            12,
+            20,
+            29,
+            24,
+            15,
+            7,
+            11,
+            19,
+            27
+          ],
+          "createdAt": "2026-08-21T06:10:00.000Z",
+          "contentUrl": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+        }
+      ],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_012",
+      "clientMessageId": "client_012",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": null,
+      "createdAt": "2026-08-21T06:11:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_002",
+        "username": "sokha",
+        "displayName": "Sokha",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerEscapes.jpg"
+      },
+      "attachments": [
+        {
+          "id": "att_video_001",
+          "kind": "VIDEO",
+          "originalName": "video-1.mp4",
+          "mimeType": "video/mp4",
+          "size": 2300000,
+          "durationMs": 15000,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:11:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+        }
+      ],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_013",
+      "clientMessageId": "client_013",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Look at this 😂",
+      "createdAt": "2026-08-21T06:12:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_002",
+        "username": "sokha",
+        "displayName": "Sokha",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerEscapes.jpg"
+      },
+      "attachments": [
+        {
+          "id": "att_video_002",
+          "kind": "VIDEO",
+          "originalName": "video-2.mp4",
+          "mimeType": "video/mp4",
+          "size": 2200000,
+          "durationMs": 15000,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:12:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+        }
+      ],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_014",
+      "clientMessageId": "client_014",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": null,
+      "createdAt": "2026-08-21T06:13:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_001",
+        "username": "bunleng",
+        "displayName": "Bunleng",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg"
+      },
+      "attachments": [
+        {
+          "id": "att_video_album_001",
+          "kind": "VIDEO",
+          "originalName": "clip-1.mp4",
+          "mimeType": "video/mp4",
+          "size": 2300000,
+          "durationMs": 15000,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:13:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+        },
+        {
+          "id": "att_video_album_002",
+          "kind": "VIDEO",
+          "originalName": "clip-2.mp4",
+          "mimeType": "video/mp4",
+          "size": 2200000,
+          "durationMs": 15000,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:13:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+        },
+        {
+          "id": "att_video_album_003",
+          "kind": "VIDEO",
+          "originalName": "clip-3.mp4",
+          "mimeType": "video/mp4",
+          "size": 2400000,
+          "durationMs": 60000,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:13:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+        }
+      ],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_015",
+      "clientMessageId": "client_015",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "Photo + video in one message",
+      "createdAt": "2026-08-21T06:14:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_001",
+        "username": "bunleng",
+        "displayName": "Bunleng",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg"
+      },
+      "attachments": [
+        {
+          "id": "att_mix_img_001",
+          "kind": "IMAGE",
+          "originalName": "before.jpg",
+          "mimeType": "image/jpeg",
+          "size": 260000,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:14:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerJoyrides.jpg"
+        },
+        {
+          "id": "att_mix_video_001",
+          "kind": "VIDEO",
+          "originalName": "after.mp4",
+          "mimeType": "video/mp4",
+          "size": 2500000,
+          "durationMs": 15000,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:14:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+        }
+      ],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_016",
+      "clientMessageId": "client_016",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Mixed media album 🔥",
+      "createdAt": "2026-08-21T06:15:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_002",
+        "username": "sokha",
+        "displayName": "Sokha",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerEscapes.jpg"
+      },
+      "attachments": [
+        {
+          "id": "att_mix2_img_001",
+          "kind": "IMAGE",
+          "originalName": "mixed-1.jpg",
+          "mimeType": "image/jpeg",
+          "size": 250000,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:15:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg"
+        },
+        {
+          "id": "att_mix2_video_001",
+          "kind": "VIDEO",
+          "originalName": "mixed-1.mp4",
+          "mimeType": "video/mp4",
+          "size": 2300000,
+          "durationMs": 15000,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:15:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+        },
+        {
+          "id": "att_mix2_img_002",
+          "kind": "IMAGE",
+          "originalName": "mixed-2.jpg",
+          "mimeType": "image/jpeg",
+          "size": 240000,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:15:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerEscapes.jpg"
+        },
+        {
+          "id": "att_mix2_video_002",
+          "kind": "VIDEO",
+          "originalName": "mixed-2.mp4",
+          "mimeType": "video/mp4",
+          "size": 2200000,
+          "durationMs": 15000,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:15:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+        },
+        {
+          "id": "att_mix2_img_003",
+          "kind": "IMAGE",
+          "originalName": "mixed-3.jpg",
+          "mimeType": "image/jpeg",
+          "size": 230000,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:15:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerFun.jpg"
+        }
+      ],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_017",
+      "clientMessageId": "client_017",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "Screenshot + PDF",
+      "createdAt": "2026-08-21T06:16:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_001",
+        "username": "bunleng",
+        "displayName": "Bunleng",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg"
+      },
+      "attachments": [
+        {
+          "id": "att_file_mix_img_001",
+          "kind": "IMAGE",
+          "originalName": "screenshot.jpg",
+          "mimeType": "image/jpeg",
+          "size": 245000,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:16:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerMeltdowns.jpg"
+        },
+        {
+          "id": "att_file_mix_file_001",
+          "kind": "FILE",
+          "originalName": "requirements.pdf",
+          "mimeType": "application/pdf",
+          "size": 1015808,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:16:00.000Z",
+          "contentUrl": "https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf"
+        }
+      ],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_018",
+      "clientMessageId": "client_018",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Everything from the meeting",
+      "createdAt": "2026-08-21T06:17:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_002",
+        "username": "sokha",
+        "displayName": "Sokha",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerEscapes.jpg"
+      },
+      "attachments": [
+        {
+          "id": "att_everything_img_001",
+          "kind": "IMAGE",
+          "originalName": "meeting.jpg",
+          "mimeType": "image/jpeg",
+          "size": 230000,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:17:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerFun.jpg"
+        },
+        {
+          "id": "att_everything_video_001",
+          "kind": "VIDEO",
+          "originalName": "meeting-demo.mp4",
+          "mimeType": "video/mp4",
+          "size": 2400000,
+          "durationMs": 15000,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:17:00.000Z",
+          "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"
+        },
+        {
+          "id": "att_everything_file_001",
+          "kind": "FILE",
+          "originalName": "meeting-notes.pdf",
+          "mimeType": "application/pdf",
+          "size": 1015808,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:17:00.000Z",
+          "contentUrl": "https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf"
+        }
+      ],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_019",
+      "clientMessageId": "client_019",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": "Yeah this one looks better.",
+      "createdAt": "2026-08-21T06:18:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": "msg_007",
+      "sender": {
+        "id": "user_002",
+        "username": "sokha",
+        "displayName": "Sokha",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerEscapes.jpg"
+      },
+      "attachments": [],
+      "replyTo": {
+        "id": "msg_007",
+        "content": "Nice view 😌",
+        "sender": {
+          "id": "user_001",
+          "username": "bunleng",
+          "displayName": "Bunleng",
+          "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg"
+        },
+        "attachments": [
+          {
+            "id": "att_image_002",
+            "kind": "IMAGE",
+            "originalName": "photo-2.jpg",
+            "mimeType": "image/jpeg",
+            "size": 240000,
+            "durationMs": null,
+            "waveform": [],
+            "createdAt": "2026-08-21T06:06:00.000Z",
+            "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerEscapes.jpg"
+          }
+        ]
+      },
+      "reactions": []
+    },
+    {
+      "id": "msg_020",
+      "clientMessageId": "client_020",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "The video quality is actually good.dsagfhjkljhgfdsfghjmwertjgfeqwerthjgfwerghjmhgrewefghjgf",
+      "createdAt": "2026-08-21T06:19:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": "msg_013",
+      "sender": {
+        "id": "user_001",
+        "username": "bunleng",
+        "displayName": "Bunleng",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg"
+      },
+      "attachments": [],
+      "replyTo": {
+        "id": "msg_013",
+        "content": "Look at this 😂",
+        "sender": {
+          "id": "user_002",
+          "username": "sokha",
+          "displayName": "Sokha",
+          "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerEscapes.jpg"
+        },
+        "attachments": [
+          {
+            "id": "att_video_002",
+            "kind": "VIDEO",
+            "originalName": "video-2.mp4",
+            "mimeType": "video/mp4",
+            "size": 2200000,
+            "durationMs": 15000,
+            "waveform": [],
+            "createdAt": "2026-08-21T06:12:00.000Z",
+            "contentUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+          }
+        ]
+      },
+      "reactions": [
+        {
+          "id": "react_003",
+          "userId": "user_002",
+          "emoji": "👍",
+          "createdAt": "2026-08-21T06:19:20.000Z"
+        }
+      ]
+    },
+    {
+      "id": "msg_021",
+      "clientMessageId": "client_021",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "This message was edited.",
+      "createdAt": "2026-08-21T06:20:00.000Z",
+      "editedAt": "2026-08-21T06:20:45.000Z",
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_001",
+        "username": "bunleng",
+        "displayName": "Bunleng",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg"
+      },
+      "attachments": [],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_022",
+      "clientMessageId": "client_022",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "content": null,
+      "createdAt": "2026-08-21T06:21:00.000Z",
+      "editedAt": null,
+      "deletedAt": "2026-08-21T06:21:30.000Z",
+      "replyToId": null,
+      "sender": {
+        "id": "user_002",
+        "username": "sokha",
+        "displayName": "Sokha",
+        "avatarUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerEscapes.jpg"
+      },
+      "attachments": [],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_023",
+      "clientMessageId": "client_023",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": null,
+      "createdAt": "2026-08-21T06:22:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_001",
+        "username": "bunleng",
+        "displayName": "Bunleng",
+        "avatarUrl": null
+      },
+      "attachments": [
+        {
+          "id": "att_sticker_001",
+          "kind": "STICKER",
+          "originalName": "waving-hand.webp",
+          "mimeType": "image/webp",
+          "size": 18428,
+          "width": 512,
+          "height": 512,
+          "durationMs": null,
+          "waveform": [],
+          "createdAt": "2026-08-21T06:22:00.000Z",
+          "contentUrl": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.webp"
+        }
+      ],
+      "replyTo": null,
+      "reactions": [
+        {
+          "id": "react_sticker_001",
+          "userId": "user_002",
+          "emoji": "❤️",
+          "createdAt": "2026-08-21T06:22:15.000Z"
+        }
+      ]
+    },
+    {
+      "id": "msg_024",
+      "clientMessageId": "client_024",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_002",
+      "sendingStatus": "delivered",
+      "isPinned": true,
+      "content": "Good morning! Are we ready to test the date separators?",
+      "createdAt": "2026-08-22T02:00:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_002",
+        "username": "sokha",
+        "displayName": "Sokha",
+        "avatarUrl": null
+      },
+      "attachments": [],
+      "replyTo": null,
+      "reactions": []
+    },
+    {
+      "id": "msg_025",
+      "clientMessageId": "client_025",
+      "conversationId": "conv_mock_001",
+      "senderId": "user_001",
+      "sendingStatus": "delivered",
+      "content": "Yes, the Today separator should appear above your message.",
+      "createdAt": "2026-08-22T02:05:00.000Z",
+      "editedAt": null,
+      "deletedAt": null,
+      "replyToId": null,
+      "sender": {
+        "id": "user_001",
+        "username": "bunleng",
+        "displayName": "Bunleng",
+        "avatarUrl": null
+      },
+      "attachments": [],
+      "replyTo": null,
+      "reactions": []
+    }
+  ],
+  "nextCursor": null,
+  "hasMore": false
+}

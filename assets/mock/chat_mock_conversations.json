@@ -1,0 +1,95 @@
+{
+  "currentUserId": "current-user-id",
+  "data": [
+    {
+      "id": "conversation-1",
+      "type": "DIRECT",
+      "createdAt": "2025-03-14T00:00:00.000Z",
+      "updatedAt": "2026-09-04T00:00:00.000Z",
+      "groupId": null,
+      "group": null,
+      "members": [
+        {
+          "id": "member-current-user",
+          "userId": "current-user-id",
+          "role": "MEMBER",
+          "joinedAt": "2025-03-14T00:00:00.000Z",
+          "lastReadMessageId": null,
+          "user": {
+            "id": "current-user-id",
+            "username": "me",
+            "displayName": "You",
+            "avatarUrl": null,
+            "bio": null
+          }
+        },
+        {
+          "id": "member-g-mekong-hotel",
+          "userId": "g-mekong-hotel-user",
+          "role": "OWNER",
+          "joinedAt": "2025-03-14T00:00:00.000Z",
+          "lastReadMessageId": null,
+          "user": {
+            "id": "g-mekong-hotel-user",
+            "username": "g_mekong_hotel",
+            "displayName": "G Mekong Hotel",
+            "avatarUrl": "https://images.pexels.com/photos/39035671/pexels-photo-39035671.jpeg",
+            "bio": null
+          }
+        }
+      ],
+      "profile": {
+        "name": "សណ្ឋាគារ G Mekong Hotel",
+        "imageUrl": "https://images.pexels.com/photos/39035671/pexels-photo-39035671.jpeg",
+        "subtitle": "business chat"
+      },
+      "messages": [],
+      "unreadCount": 1
+    },
+    {
+      "id": "best-coffee",
+      "type": "DIRECT",
+      "createdAt": "2025-06-01T00:00:00.000Z",
+      "updatedAt": "2026-09-04T00:00:00.000Z",
+      "groupId": null,
+      "group": null,
+      "members": [
+        {
+          "id": "member-current-user-coffee",
+          "userId": "current-user-id",
+          "role": "MEMBER",
+          "joinedAt": "2025-06-01T00:00:00.000Z",
+          "lastReadMessageId": null,
+          "user": {
+            "id": "current-user-id",
+            "username": "me",
+            "displayName": "You",
+            "avatarUrl": null,
+            "bio": null
+          }
+        },
+        {
+          "id": "member-best-coffee",
+          "userId": "best-coffee-user",
+          "role": "OWNER",
+          "joinedAt": "2025-06-01T00:00:00.000Z",
+          "lastReadMessageId": null,
+          "user": {
+            "id": "best-coffee-user",
+            "username": "best_coffee",
+            "displayName": "Best Coffee & Bakery",
+            "avatarUrl": "https://i.pravatar.cc/320?u=fake@pravatar.com",
+            "bio": null
+          }
+        }
+      ],
+      "profile": {
+        "name": "Best Coffee & Bakery",
+        "imageUrl": "https://i.pravatar.cc/320?u=fake@pravatar.com",
+        "subtitle": "business chat"
+      },
+      "messages": [],
+      "unreadCount": 0
+    }
+  ]
+}

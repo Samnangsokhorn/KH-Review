@@ -1,0 +1,41 @@
+{
+    "flutter": {
+        "platforms": {
+            "android": {
+                "default": {
+                    "projectId": "khmer-app-e0c3a",
+                    "appId": "1:751230875952:android:c12913e56af0fe006170f5",
+                    "fileOutput": "android/app/google-services.json"
+                }
+            },
+            "ios": {
+                "default": {
+                    "projectId": "khmer-app-e0c3a",
+                    "appId": "1:751230875952:ios:17e542e046a5c6c16170f5",
+                    "uploadDebugSymbols": false,
+                    "fileOutput": "ios/Runner/GoogleService-Info.plist"
+                }
+            },
+            "macos": {
+                "default": {
+                    "projectId": "khmer-app-e0c3a",
+                    "appId": "1:751230875952:ios:bd0746d32436b1f86170f5",
+                    "uploadDebugSymbols": false,
+                    "fileOutput": "macos/Runner/GoogleService-Info.plist"
+                }
+            },
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "khmer-app-e0c3a",
+                    "configurations": {
+                        "android": "1:751230875952:android:c12913e56af0fe006170f5",
+                        "ios": "1:751230875952:ios:17e542e046a5c6c16170f5",
+                        "macos": "1:751230875952:ios:bd0746d32436b1f86170f5",
+                        "web": "1:751230875952:web:b1967aa74f5108736170f5",
+                        "windows": "1:751230875952:web:8ef897bc050e0afd6170f5"
+                    }
+                }
+            }
+        }
+    }
+}

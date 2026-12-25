@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "KH Review (development)",
+      "program": "lib/main/main_dev.dart",
+      "request": "launch",
+      "type": "dart"
+    },
+    {
+      "name": "KH Review (staging)",
+      "program": "lib/main/main_staging.dart",
+      "request": "launch",
+      "type": "dart"
+    },
+    {
+      "name": "KH Review (production)",
+      "program": "lib/main/main_prod.dart",
+      "request": "launch",
+      "type": "dart"
+    }
+  ]
+}

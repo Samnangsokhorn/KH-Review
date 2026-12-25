@@ -1,0 +1,2191 @@
+[
+  {
+    "id": "77432d1026706d7e805da846",
+    "placeId": "PP3227",
+    "status": "Approved",
+    "statusReason": null,
+    "nameEn": "Wat Phnom",
+    "nameKh": "វត្តភ្នំ",
+    "nickname": null,
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1202,
+        "districtEn": "Doun Penh",
+        "districtKh": "ដូនពេញ",
+        "communeId": 120202,
+        "communeEn": "Wat Phnom",
+        "communeKh": "វត្តភ្នំ"
+      },
+      "googleMap": "https://maps.app.goo.gl/gxwvqcCh5esM2wleO",
+      "googlePlaceLink": "https://www.google.com/maps/place/Wat+Phnom/@11.5764,104.9229,749m",
+      "coordinates": "11.5764,104.9229",
+      "centerPointNameEn": "Independence Monument",
+      "centerPointNameKm": "វិមានឯករាជ្យ"
+    },
+    "mainCategory": {
+      "_id": "9273c8eb5bb682575ec87a17",
+      "nameEn": "Culture & History",
+      "nameKh": "វប្បធម៌ និងប្រវត្តិសាស្ត្រ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "1ac826a6fce48478dcb74f21",
+        "nameEn": "Temples",
+        "nameKh": "វត្តអារាម"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "345d2cce8038a39d5e085396",
+        "nameEn": "Pagoda",
+        "nameKh": "វត្ត"
+      },
+      {
+        "_id": "4b50af03b971722f244f58d6",
+        "nameEn": "Historical Site",
+        "nameKh": "ទីតាំងប្រវត្តិសាស្ត្រ"
+      }
+    ],
+    "typeOfFood": [],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "69cbee3772a077021721a278",
+        "nameEn": "Worshiping",
+        "nameKh": "ការបួងសួង"
+      },
+      {
+        "_id": "f64f7fd633dbdde131ca3766",
+        "nameEn": "Photography",
+        "nameKh": "ការថតរូប"
+      },
+      {
+        "_id": "e4d58e72e310275dff6c15c0",
+        "nameEn": "Sightseeing",
+        "nameKh": "ការទស្សនា"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "c8e9df469611a11f5125227c",
+        "nameEn": "Historic",
+        "nameKh": "បុរាណ"
+      },
+      {
+        "_id": "3712da86a78c49ea20e32684",
+        "nameEn": "Chill",
+        "nameKh": "ស្ងប់ស្ងាត់"
+      }
+    ],
+    "reviews": {
+      "star": 4.7,
+      "ratingQuantity": 0,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-48435/1200/800"
+    },
+    "distance": 4719,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP3350",
+    "currentStatus": {
+      "status": "OPEN",
+      "labelEn": "Open",
+      "labelKh": "កំពុងបើក",
+      "timeTextEn": "Closes at 18:00",
+      "timeTextKh": "បិទនៅម៉ោង 18:00"
+    }
+  },
+  {
+    "id": "09348334896a68f812d810a4",
+    "placeId": "PP2709",
+    "status": "Pending",
+    "statusReason": null,
+    "nameEn": "Royal Palace",
+    "nameKh": "ព្រះបរមរាជវាំង",
+    "nickname": null,
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1202,
+        "districtEn": "Doun Penh",
+        "districtKh": "ដូនពេញ",
+        "communeId": 120203,
+        "communeEn": "Chey Chummeah",
+        "communeKh": "ជ័យជំនះ"
+      },
+      "googleMap": "https://maps.app.goo.gl/kBRIg6QjcwIAcw58c",
+      "googlePlaceLink": "https://www.google.com/maps/place/Royal+Palace/@11.5632,104.9311,749m",
+      "coordinates": "11.5632,104.9311",
+      "centerPointNameEn": "Central Market",
+      "centerPointNameKm": "ផ្សារធំថ្មី"
+    },
+    "mainCategory": {
+      "_id": "b673bd4755d05ad7853c1f76",
+      "nameEn": "Culture & History",
+      "nameKh": "វប្បធម៌ និងប្រវត្តិសាស្ត្រ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "eb97706ca828bca0385813db",
+        "nameEn": "Landmarks",
+        "nameKh": "ទីសម្គាល់"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "ad3c681d06bd2aa399dac946",
+        "nameEn": "Historical Site",
+        "nameKh": "ទីតាំងប្រវត្តិសាស្ត្រ"
+      }
+    ],
+    "typeOfFood": [],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "dc59c0996daeee6f529a2797",
+        "nameEn": "Sightseeing",
+        "nameKh": "ការទស្សនា"
+      },
+      {
+        "_id": "64017f2ed6cfc7403d75e173",
+        "nameEn": "Photography",
+        "nameKh": "ការថតរូប"
+      },
+      {
+        "_id": "e4eaede5fe878f78e2978aa2",
+        "nameEn": "Learning History",
+        "nameKh": "រៀនប្រវត្តិសាស្ត្រ"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "447c462ddaed16dc0cf0b9cd",
+        "nameEn": "Historic",
+        "nameKh": "បុរាណ"
+      }
+    ],
+    "reviews": {
+      "star": 4.3,
+      "ratingQuantity": 757,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-79070/1200/800"
+    },
+    "distance": 3663,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP0002",
+    "currentStatus": {
+      "status": "OPEN",
+      "labelEn": "Open",
+      "labelKh": "កំពុងបើក",
+      "timeTextEn": "Closes at 17:00",
+      "timeTextKh": "បិទនៅម៉ោង 17:00"
+    }
+  },
+  {
+    "id": "0cac5e40c02d4e518ca6eaac",
+    "placeId": "PP1239",
+    "status": "Approved",
+    "statusReason": null,
+    "nameEn": "Central Market",
+    "nameKh": "ផ្សារធំថ្មី",
+    "nickname": null,
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1202,
+        "districtEn": "Doun Penh",
+        "districtKh": "ដូនពេញ",
+        "communeId": 120206,
+        "communeEn": "Phsar Thmei I",
+        "communeKh": "ផ្សារថ្មីមួយ"
+      },
+      "googleMap": "https://maps.app.goo.gl/pfbH9vOWOU6mbjhPI",
+      "googlePlaceLink": "https://www.google.com/maps/place/Central+Market/@11.5696,104.9215,749m",
+      "coordinates": "11.5696,104.9215",
+      "centerPointNameEn": "Central Market",
+      "centerPointNameKm": "ផ្សារធំថ្មី"
+    },
+    "mainCategory": {
+      "_id": "6e8b5359309cc6273931bdb2",
+      "nameEn": "Shopping",
+      "nameKh": "ទិញទំនិញ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "a0df3dbe4d58fed8a728e7ec",
+        "nameEn": "Markets",
+        "nameKh": "ផ្សារ"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "a0fa5f6b8a880627df7ffe02",
+        "nameEn": "Traditional Market",
+        "nameKh": "ផ្សារប្រពៃណី"
+      }
+    ],
+    "typeOfFood": [],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "97c79bfbdabe898736a3566f",
+        "nameEn": "Shopping",
+        "nameKh": "ការទិញទំនិញ"
+      },
+      {
+        "_id": "893697b590481194f309ffea",
+        "nameEn": "Eating",
+        "nameKh": "បរិភោអាហារ"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "518f32cf21449273d7cee9d9",
+        "nameEn": "Lively",
+        "nameKh": "រស់រវើក"
+      }
+    ],
+    "reviews": {
+      "star": 4.4,
+      "ratingQuantity": 66,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-97005/1200/800"
+    },
+    "distance": 1675,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP0002",
+    "currentStatus": {
+      "status": "OPEN",
+      "labelEn": "Open",
+      "labelKh": "កំពុងបើក",
+      "timeTextEn": "Closes at 17:00",
+      "timeTextKh": "បិទនៅម៉ោង 17:00"
+    }
+  },
+  {
+    "id": "82575250def91799e2786d37",
+    "placeId": "PP2752",
+    "status": "Rejected",
+    "statusReason": "Duplicate place already exists",
+    "nameEn": "Russian Market",
+    "nameKh": "ផ្សារទួលទំពូង",
+    "nickname": null,
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1201,
+        "districtEn": "Chamkar Mon",
+        "districtKh": "ចំការមន",
+        "communeId": 120104,
+        "communeEn": "Tuol Tumpung I",
+        "communeKh": "ទួលទំពូងមួយ"
+      },
+      "googleMap": "https://maps.app.goo.gl/4ZektUJrhQR6FEecA",
+      "googlePlaceLink": "https://www.google.com/maps/place/Russian+Market/@11.5389,104.9124,749m",
+      "coordinates": "11.5389,104.9124",
+      "centerPointNameEn": "Royal Palace",
+      "centerPointNameKm": "ព្រះបរមរាជវាំង"
+    },
+    "mainCategory": {
+      "_id": "a80270815fe85df2fbdaa35a",
+      "nameEn": "Shopping",
+      "nameKh": "ទិញទំនិញ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "df9c1e2a8a3c0ed16bfe1684",
+        "nameEn": "Markets",
+        "nameKh": "ផ្សារ"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "9ef307590d273e34f98dff7e",
+        "nameEn": "Traditional Market",
+        "nameKh": "ផ្សារប្រពៃណី"
+      }
+    ],
+    "typeOfFood": [],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "4c6428da8099f4efbacea67c",
+        "nameEn": "Shopping",
+        "nameKh": "ការទិញទំនិញ"
+      },
+      {
+        "_id": "7d1afcc4f14a3e3e04d42f8a",
+        "nameEn": "Eating",
+        "nameKh": "បរិភោអាហារ"
+      },
+      {
+        "_id": "c2acaf127972d33e5901a19b",
+        "nameEn": "Photography",
+        "nameKh": "ការថតរូប"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "bd47d5552c7f47e8e80e952e",
+        "nameEn": "Lively",
+        "nameKh": "រស់រវើក"
+      }
+    ],
+    "reviews": {
+      "star": 4.7,
+      "ratingQuantity": 0,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-83747/1200/800"
+    },
+    "distance": 7001,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP0001",
+    "currentStatus": {
+      "status": "OPEN",
+      "labelEn": "Open",
+      "labelKh": "កំពុងបើក",
+      "timeTextEn": "Closes at 17:00",
+      "timeTextKh": "បិទនៅម៉ោង 17:00"
+    }
+  },
+  {
+    "id": "96cf37cb990c801f97b76843",
+    "placeId": "PP3800",
+    "status": "Approved",
+    "statusReason": null,
+    "nameEn": "Independence Monument",
+    "nameKh": "វិមានឯករាជ្យ",
+    "nickname": "Independence",
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1201,
+        "districtEn": "Chamkar Mon",
+        "districtKh": "ចំការមន",
+        "communeId": 120101,
+        "communeEn": "Tonle Basak",
+        "communeKh": "ទន្លេបាសាក់"
+      },
+      "googleMap": "https://maps.app.goo.gl/OtBJTfsUkiH8G4ZpZ",
+      "googlePlaceLink": "https://www.google.com/maps/place/Independence+Monument/@11.5564,104.9282,749m",
+      "coordinates": "11.5564,104.9282",
+      "centerPointNameEn": "Wat Phnom",
+      "centerPointNameKm": "វត្តភ្នំ"
+    },
+    "mainCategory": {
+      "_id": "f9a3e247cb2c083eb8cb37f0",
+      "nameEn": "Attraction",
+      "nameKh": "កន្លែងដើរ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "a72e9d34119f3374cebd4d3f",
+        "nameEn": "Landmarks",
+        "nameKh": "ទីសម្គាល់"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "d81b6ee7b3bb1c863e2601a7",
+        "nameEn": "Historical Site",
+        "nameKh": "ទីតាំងប្រវត្តិសាស្ត្រ"
+      },
+      {
+        "_id": "462667a40844853040b7a058",
+        "nameEn": "Park",
+        "nameKh": "សួនសាធារណៈ"
+      }
+    ],
+    "typeOfFood": [],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "14d32feb3e719e01fcd3fe22",
+        "nameEn": "Photography",
+        "nameKh": "ការថតរូប"
+      },
+      {
+        "_id": "a4248ac9ed336de7daecd3ad",
+        "nameEn": "Walking",
+        "nameKh": "ការដើរលេង"
+      },
+      {
+        "_id": "a8b4f2222d3b41a3dbd199b3",
+        "nameEn": "Relaxing",
+        "nameKh": "ការសម្រាក"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "64f73bb387d080589ab054c2",
+        "nameEn": "Historic",
+        "nameKh": "បុរាណ"
+      },
+      {
+        "_id": "4026cdea5b9a2145128edfed",
+        "nameEn": "Chill",
+        "nameKh": "ស្ងប់ស្ងាត់"
+      }
+    ],
+    "reviews": {
+      "star": 4.1,
+      "ratingQuantity": 778,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-14919/1200/800"
+    },
+    "distance": 5705,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP0003",
+    "currentStatus": {
+      "status": "OPEN_24_7",
+      "labelEn": "Open",
+      "labelKh": "កំពុងបើក",
+      "timeTextEn": "24/7",
+      "timeTextKh": "24/7"
+    }
+  },
+  {
+    "id": "f917c10696489a30fd54c7b2",
+    "placeId": "PP1726",
+    "status": "Approved",
+    "statusReason": null,
+    "nameEn": "Tuol Sleng Genocide Museum",
+    "nameKh": "សារមន្ទីរឧក្រិដ្ឋកម្មប្រល័យពូជសាសន៍ទួលស្លែង",
+    "nickname": "Tuol",
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1204,
+        "districtEn": "Tuol Kouk",
+        "districtKh": "ទួលគោក",
+        "communeId": 120405,
+        "communeEn": "Tuek L'ak I",
+        "communeKh": "ទឹកល្អក់មួយ"
+      },
+      "googleMap": "https://maps.app.goo.gl/cb51JJRzhbuXMZ5f0",
+      "googlePlaceLink": "https://www.google.com/maps/place/Tuol+Sleng+Genocide+Museum/@11.5495,104.9175,749m",
+      "coordinates": "11.5495,104.9175",
+      "centerPointNameEn": "Central Market",
+      "centerPointNameKm": "ផ្សារធំថ្មី"
+    },
+    "mainCategory": {
+      "_id": "7dc2c9a7a5236bb473486542",
+      "nameEn": "Culture & History",
+      "nameKh": "វប្បធម៌ និងប្រវត្តិសាស្ត្រ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "5feeaa4e2fe981b29ee11b92",
+        "nameEn": "Museums",
+        "nameKh": "សារមន្ទីរ"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "2ce1e6af41e3a2517ee5bb9c",
+        "nameEn": "Museum",
+        "nameKh": "សារមន្ទីរ"
+      }
+    ],
+    "typeOfFood": [],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "da1a2a3c984a24b9c429ca42",
+        "nameEn": "Learning History",
+        "nameKh": "រៀនប្រវត្តិសាស្ត្រ"
+      },
+      {
+        "_id": "db0b956af67442931a4c4555",
+        "nameEn": "Sightseeing",
+        "nameKh": "ការទស្សនា"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "e1db7e9e779f6bee9cd56481",
+        "nameEn": "Historic",
+        "nameKh": "បុរាណ"
+      }
+    ],
+    "reviews": {
+      "star": 4.4,
+      "ratingQuantity": 0,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-72685/1200/800"
+    },
+    "distance": 1730,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP0002",
+    "currentStatus": {
+      "status": "OPEN",
+      "labelEn": "Open",
+      "labelKh": "កំពុងបើក",
+      "timeTextEn": "Closes at 17:00",
+      "timeTextKh": "បិទនៅម៉ោង 17:00"
+    }
+  },
+  {
+    "id": "9258e4d27eb0d1cb7c2b70a3",
+    "placeId": "PP3537",
+    "status": "Approved",
+    "statusReason": null,
+    "nameEn": "Koh Pich (Diamond Island)",
+    "nameKh": "កោះពេជ្រ",
+    "nickname": "Koh",
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1201,
+        "districtEn": "Chamkar Mon",
+        "districtKh": "ចំការមន",
+        "communeId": 120101,
+        "communeEn": "Tonle Basak",
+        "communeKh": "ទន្លេបាសាក់"
+      },
+      "googleMap": "https://maps.app.goo.gl/OXirZRiRBaepZITGg",
+      "googlePlaceLink": "https://www.google.com/maps/place/Koh+Pich+(Diamond+Island)/@11.544,104.94,749m",
+      "coordinates": "11.544,104.94",
+      "centerPointNameEn": "Independence Monument",
+      "centerPointNameKm": "វិមានឯករាជ្យ"
+    },
+    "mainCategory": {
+      "_id": "979317de23f0749d0b7d52b2",
+      "nameEn": "Attraction",
+      "nameKh": "កន្លែងដើរ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "0cf1cb80b2b73a41ba5ef542",
+        "nameEn": "Fun Activities",
+        "nameKh": "សកម្មភាពសប្បាយៗ"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "e196161a9cf8169b1a83bdce",
+        "nameEn": "Riverside",
+        "nameKh": "មាត់ទន្លេ"
+      },
+      {
+        "_id": "ca5ffb82d2d59a32a99ed5eb",
+        "nameEn": "Park",
+        "nameKh": "សួនសាធារណៈ"
+      }
+    ],
+    "typeOfFood": [],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "e1bd812cb504e1427bbc14eb",
+        "nameEn": "Walking",
+        "nameKh": "ការដើរលេង"
+      },
+      {
+        "_id": "be24bca87305fc388e69f634",
+        "nameEn": "Photography",
+        "nameKh": "ការថតរូប"
+      },
+      {
+        "_id": "2e5e2ab29955b73647f0bbe4",
+        "nameEn": "Exercising",
+        "nameKh": "ការហាត់ប្រាណ"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "229cfdd24a2eeb454d134955",
+        "nameEn": "Modern",
+        "nameKh": "ទំនើប"
+      },
+      {
+        "_id": "a7b92868492545a102186d0f",
+        "nameEn": "Family Friendly",
+        "nameKh": "សមរម្យសម្រាប់គ្រួសារ"
+      }
+    ],
+    "reviews": {
+      "star": 4.7,
+      "ratingQuantity": 0,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-84137/1200/800"
+    },
+    "distance": 4999,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP3350",
+    "currentStatus": {
+      "status": "OPEN_24_7",
+      "labelEn": "Open",
+      "labelKh": "កំពុងបើក",
+      "timeTextEn": "24/7",
+      "timeTextKh": "24/7"
+    }
+  },
+  {
+    "id": "215edfe6a4aabc4b3a7e38e7",
+    "placeId": "PP0677",
+    "status": "Approved",
+    "statusReason": null,
+    "nameEn": "Aeon Mall Sen Sok City",
+    "nameKh": "អ៊ីអនមល សែនសុខ ស៊ីធី",
+    "nickname": null,
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1208,
+        "districtEn": "Sen Sok",
+        "districtKh": "សែនសុខ",
+        "communeId": 120802,
+        "communeEn": "Phnom Penh Thmei",
+        "communeKh": "ភ្នំពេញថ្មី"
+      },
+      "googleMap": "https://maps.app.goo.gl/d61z73Y5Slj9C2Efy",
+      "googlePlaceLink": "https://www.google.com/maps/place/Aeon+Mall+Sen+Sok+City/@11.5981,104.8861,749m",
+      "coordinates": "11.5981,104.8861",
+      "centerPointNameEn": "Wat Phnom",
+      "centerPointNameKm": "វត្តភ្នំ"
+    },
+    "mainCategory": {
+      "_id": "e76b119ff903d48bcb1c16b9",
+      "nameEn": "Shopping",
+      "nameKh": "ទិញទំនិញ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "2ce8343cbab46c1114afe44a",
+        "nameEn": "Malls",
+        "nameKh": "ផ្សារទំនើប"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "a5c9af9f0ba3d90f871f5c47",
+        "nameEn": "Shopping Mall",
+        "nameKh": "ផ្សារទំនើប"
+      }
+    ],
+    "typeOfFood": [],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "1360ead4d6df146afca5eab8",
+        "nameEn": "Shopping",
+        "nameKh": "ការទិញទំនិញ"
+      },
+      {
+        "_id": "f67897996fafb893ccb49192",
+        "nameEn": "Eating",
+        "nameKh": "បរិភោអាហារ"
+      },
+      {
+        "_id": "be8f6688437717713daf3405",
+        "nameEn": "Relaxing",
+        "nameKh": "ការសម្រាក"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "dff69a912715d51cf591093a",
+        "nameEn": "Modern",
+        "nameKh": "ទំនើប"
+      },
+      {
+        "_id": "9ef4e863a5e850a965cda2c3",
+        "nameEn": "Family Friendly",
+        "nameKh": "សមរម្យសម្រាប់គ្រួសារ"
+      }
+    ],
+    "reviews": {
+      "star": 4.0,
+      "ratingQuantity": 0,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-42416/1200/800"
+    },
+    "distance": 4114,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP0003",
+    "currentStatus": {
+      "status": "OPEN",
+      "labelEn": "Open",
+      "labelKh": "កំពុងបើក",
+      "timeTextEn": "Closes at 21:00",
+      "timeTextKh": "បិទនៅម៉ោង 21:00"
+    }
+  },
+  {
+    "id": "8a908b713e95c939b774f4eb",
+    "placeId": "PP1803",
+    "status": "Pending",
+    "statusReason": null,
+    "nameEn": "Aeon Mall Phnom Penh",
+    "nameKh": "អ៊ីអនមល ភ្នំពេញ",
+    "nickname": "Aeon",
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1201,
+        "districtEn": "Chamkar Mon",
+        "districtKh": "ចំការមន",
+        "communeId": 120101,
+        "communeEn": "Tonle Basak",
+        "communeKh": "ទន្លេបាសាក់"
+      },
+      "googleMap": "https://maps.app.goo.gl/IDHPnpU2fBReIdHFJ",
+      "googlePlaceLink": "https://www.google.com/maps/place/Aeon+Mall+Phnom+Penh/@11.5476,104.9327,749m",
+      "coordinates": "11.5476,104.9327",
+      "centerPointNameEn": "Wat Phnom",
+      "centerPointNameKm": "វត្តភ្នំ"
+    },
+    "mainCategory": {
+      "_id": "45ae36f2e1e4de1e90c80621",
+      "nameEn": "Shopping",
+      "nameKh": "ទិញទំនិញ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "db212f19d54dbcecc24b35c4",
+        "nameEn": "Malls",
+        "nameKh": "ផ្សារទំនើប"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "7009edc77eb48631d076231e",
+        "nameEn": "Shopping Mall",
+        "nameKh": "ផ្សារទំនើប"
+      }
+    ],
+    "typeOfFood": [],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "171ce761497aa7947d9815df",
+        "nameEn": "Shopping",
+        "nameKh": "ការទិញទំនិញ"
+      },
+      {
+        "_id": "1bcadd49c5f7794e1dd4c786",
+        "nameEn": "Eating",
+        "nameKh": "បរិភោអាហារ"
+      },
+      {
+        "_id": "a2eb2618c1266f6a90663f76",
+        "nameEn": "Relaxing",
+        "nameKh": "ការសម្រាក"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "c7a9ceb98bfe3fa6bad17408",
+        "nameEn": "Modern",
+        "nameKh": "ទំនើប"
+      },
+      {
+        "_id": "d946a7c7fa8ffe5b54f51121",
+        "nameEn": "Family Friendly",
+        "nameKh": "សមរម្យសម្រាប់គ្រួសារ"
+      }
+    ],
+    "reviews": {
+      "star": 4.6,
+      "ratingQuantity": 0,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-82668/1200/800"
+    },
+    "distance": 3841,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP0003",
+    "currentStatus": {
+      "status": "OPEN",
+      "labelEn": "Open",
+      "labelKh": "កំពុងបើក",
+      "timeTextEn": "Closes at 21:00",
+      "timeTextKh": "បិទនៅម៉ោង 21:00"
+    }
+  },
+  {
+    "id": "eb1ff00d00890d5334768b8c",
+    "placeId": "PP0423",
+    "status": "Pending",
+    "statusReason": null,
+    "nameEn": "Wat Langka",
+    "nameKh": "វត្តលង្កា",
+    "nickname": null,
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1201,
+        "districtEn": "Chamkar Mon",
+        "districtKh": "ចំការមន",
+        "communeId": 120102,
+        "communeEn": "Boeng Keng Kang I",
+        "communeKh": "បឹងកេងកងមួយ"
+      },
+      "googleMap": "https://maps.app.goo.gl/7CpRsZe9ObzxDNRf0",
+      "googlePlaceLink": "https://www.google.com/maps/place/Wat+Langka/@11.5558,104.9265,749m",
+      "coordinates": "11.5558,104.9265",
+      "centerPointNameEn": "Royal Palace",
+      "centerPointNameKm": "ព្រះបរមរាជវាំង"
+    },
+    "mainCategory": {
+      "_id": "a3176f812815a064c2957cac",
+      "nameEn": "Culture & History",
+      "nameKh": "វប្បធម៌ និងប្រវត្តិសាស្ត្រ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "42b13d72aca08ef7bcd5c297",
+        "nameEn": "Temples",
+        "nameKh": "វត្តអារាម"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "2284c4cab3209eb83425ded3",
+        "nameEn": "Pagoda",
+        "nameKh": "វត្ត"
+      }
+    ],
+    "typeOfFood": [],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "02b2ac09dc275c54898f425d",
+        "nameEn": "Worshiping",
+        "nameKh": "ការបួងសួង"
+      },
+      {
+        "_id": "8d9f2b87f6e3490cacaead49",
+        "nameEn": "Photography",
+        "nameKh": "ការថតរូប"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "a6fa5ca9f7ac8cb3650e6e92",
+        "nameEn": "Chill",
+        "nameKh": "ស្ងប់ស្ងាត់"
+      },
+      {
+        "_id": "df49784dc2efcd1b237b51ca",
+        "nameEn": "Historic",
+        "nameKh": "បុរាណ"
+      }
+    ],
+    "reviews": {
+      "star": 4.8,
+      "ratingQuantity": 0,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-1383/1200/800"
+    },
+    "distance": 1665,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP0001",
+    "currentStatus": {
+      "status": "OPEN",
+      "labelEn": "Open",
+      "labelKh": "កំពុងបើក",
+      "timeTextEn": "Closes at 19:00",
+      "timeTextKh": "បិទនៅម៉ោង 19:00"
+    }
+  },
+  {
+    "id": "ebce4b0f39d234b9ae6fbf3e",
+    "placeId": "PP3057",
+    "status": "Approved",
+    "statusReason": null,
+    "nameEn": "Phnom Penh Riverside",
+    "nameKh": "មាត់ទន្លេភ្នំពេញ",
+    "nickname": "Phnom",
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1202,
+        "districtEn": "Doun Penh",
+        "districtKh": "ដូនពេញ",
+        "communeId": 120201,
+        "communeEn": "Chaktomuk",
+        "communeKh": "ចតុមុខ"
+      },
+      "googleMap": "https://maps.app.goo.gl/CecSbvgX5TFIuACXN",
+      "googlePlaceLink": "https://www.google.com/maps/place/Phnom+Penh+Riverside/@11.565,104.9332,749m",
+      "coordinates": "11.565,104.9332",
+      "centerPointNameEn": "Royal Palace",
+      "centerPointNameKm": "ព្រះបរមរាជវាំង"
+    },
+    "mainCategory": {
+      "_id": "5dc06edc0668235ba6e38fac",
+      "nameEn": "Attraction",
+      "nameKh": "កន្លែងដើរ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "c3bbe5924a37935b4cd4cd5f",
+        "nameEn": "Fun Activities",
+        "nameKh": "សកម្មភាពសប្បាយៗ"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "55f945ae1b0f46cfdfdef520",
+        "nameEn": "Riverside",
+        "nameKh": "មាត់ទន្លេ"
+      },
+      {
+        "_id": "7918795ef338b1e6d3791e8b",
+        "nameEn": "Park",
+        "nameKh": "សួនសាធារណៈ"
+      }
+    ],
+    "typeOfFood": [],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "2e376bd54661b85a99834d18",
+        "nameEn": "Walking",
+        "nameKh": "ការដើរលេង"
+      },
+      {
+        "_id": "4474a7cf48dce22c8befa02e",
+        "nameEn": "Relaxing",
+        "nameKh": "ការសម្រាក"
+      },
+      {
+        "_id": "b2c6d6f8a9a4fa113e035ee0",
+        "nameEn": "Photography",
+        "nameKh": "ការថតរូប"
+      },
+      {
+        "_id": "d649582b82b51c97d2306f24",
+        "nameEn": "Drinking",
+        "nameKh": "ពិសារទឹក"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "7e00a3d4f27c233ab94c4420",
+        "nameEn": "Lively",
+        "nameKh": "រស់រវើក"
+      },
+      {
+        "_id": "5eb64de62343cbda47827909",
+        "nameEn": "Romantic",
+        "nameKh": "រ៉ូមែនទិក"
+      }
+    ],
+    "reviews": {
+      "star": 4.0,
+      "ratingQuantity": 626,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-24727/1200/800"
+    },
+    "distance": 6468,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP0001",
+    "currentStatus": {
+      "status": "OPEN_24_7",
+      "labelEn": "Open",
+      "labelKh": "កំពុងបើក",
+      "timeTextEn": "24/7",
+      "timeTextKh": "24/7"
+    }
+  },
+  {
+    "id": "7fc37f20ba4cdb5f20208611",
+    "placeId": "PP3985",
+    "status": "Approved",
+    "statusReason": null,
+    "nameEn": "Olympic Stadium",
+    "nameKh": "កីឡដ្ឋានជាតិអូឡាំពិក",
+    "nickname": null,
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1203,
+        "districtEn": "Prampir Meakkakra",
+        "districtKh": "ប្រាំពីរមករា",
+        "communeId": 120301,
+        "communeEn": "Veal Vong",
+        "communeKh": "វាលវង់"
+      },
+      "googleMap": "https://maps.app.goo.gl/FMFzRfHMrtFmYHyNZ",
+      "googlePlaceLink": "https://www.google.com/maps/place/Olympic+Stadium/@11.5517,104.9143,749m",
+      "coordinates": "11.5517,104.9143",
+      "centerPointNameEn": "Independence Monument",
+      "centerPointNameKm": "វិមានឯករាជ្យ"
+    },
+    "mainCategory": {
+      "_id": "29d7172d3e19530405fb85b4",
+      "nameEn": "Attraction",
+      "nameKh": "កន្លែងដើរ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "830ad8282feb1f5b58337010",
+        "nameEn": "Fun Activities",
+        "nameKh": "សកម្មភាពសប្បាយៗ"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "71fbc451d7a7da82b31571c2",
+        "nameEn": "Stadium",
+        "nameKh": "កីឡដ្ឋាន"
+      },
+      {
+        "_id": "e99a2e0b6997ebf6740d07b0",
+        "nameEn": "Park",
+        "nameKh": "សួនសាធារណៈ"
+      }
+    ],
+    "typeOfFood": [],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "a0c9367df148217dbe234c21",
+        "nameEn": "Exercising",
+        "nameKh": "ការហាត់ប្រាណ"
+      },
+      {
+        "_id": "d4798acaae872643435eead3",
+        "nameEn": "Walking",
+        "nameKh": "ការដើរលេង"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "b6e9e8325916a427bc19850c",
+        "nameEn": "Lively",
+        "nameKh": "រស់រវើក"
+      }
+    ],
+    "reviews": {
+      "star": 4.7,
+      "ratingQuantity": 574,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-72106/1200/800"
+    },
+    "distance": 4143,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP3350",
+    "currentStatus": {
+      "status": "CLOSED",
+      "labelEn": "Closed",
+      "labelKh": "បានបិទ",
+      "timeTextEn": "Opens at 05:00",
+      "timeTextKh": "បើកនៅម៉ោង 05:00"
+    }
+  },
+  {
+    "id": "4301746cb282026e42a31e15",
+    "placeId": "PP3885",
+    "status": "Pending",
+    "statusReason": null,
+    "nameEn": "Wat Ounalom",
+    "nameKh": "វត្តឧណ្ណាលោម",
+    "nickname": "Wat",
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1202,
+        "districtEn": "Doun Penh",
+        "districtKh": "ដូនពេញ",
+        "communeId": 120201,
+        "communeEn": "Chaktomuk",
+        "communeKh": "ចតុមុខ"
+      },
+      "googleMap": "https://maps.app.goo.gl/ASExAv4rBjMMOE2Df",
+      "googlePlaceLink": "https://www.google.com/maps/place/Wat+Ounalom/@11.5682,104.9325,749m",
+      "coordinates": "11.5682,104.9325",
+      "centerPointNameEn": "Independence Monument",
+      "centerPointNameKm": "វិមានឯករាជ្យ"
+    },
+    "mainCategory": {
+      "_id": "c4d670cbffbac850a7081fb7",
+      "nameEn": "Culture & History",
+      "nameKh": "វប្បធម៌ និងប្រវត្តិសាស្ត្រ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "5377817cb557ab0b46f95f12",
+        "nameEn": "Temples",
+        "nameKh": "វត្តអារាម"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "1770f0a64a5a10443b2bc3a9",
+        "nameEn": "Pagoda",
+        "nameKh": "វត្ត"
+      },
+      {
+        "_id": "a45dfa5b75c99450c15a73f4",
+        "nameEn": "Historical Site",
+        "nameKh": "ទីតាំងប្រវត្តិសាស្ត្រ"
+      }
+    ],
+    "typeOfFood": [],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "a27ba52ae08672b8301ced5d",
+        "nameEn": "Worshiping",
+        "nameKh": "ការបួងសួង"
+      },
+      {
+        "_id": "fcbc3f75e2190a832a5c522a",
+        "nameEn": "Sightseeing",
+        "nameKh": "ការទស្សនា"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "f0d5d513a66d899731cf41b0",
+        "nameEn": "Historic",
+        "nameKh": "បុរាណ"
+      },
+      {
+        "_id": "d29f6306592f39cff82c5bcb",
+        "nameEn": "Chill",
+        "nameKh": "ស្ងប់ស្ងាត់"
+      }
+    ],
+    "reviews": {
+      "star": 4.0,
+      "ratingQuantity": 0,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-57638/1200/800"
+    },
+    "distance": 7669,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP3350",
+    "currentStatus": {
+      "status": "CLOSED",
+      "labelEn": "Closed",
+      "labelKh": "បានបិទ",
+      "timeTextEn": "Opens at 06:00",
+      "timeTextKh": "បើកនៅម៉ោង 06:00"
+    }
+  },
+  {
+    "id": "432bd71cdf7f92c143e55664",
+    "placeId": "PP0274",
+    "status": "Approved",
+    "statusReason": null,
+    "nameEn": "National Museum of Cambodia",
+    "nameKh": "សារមន្ទីរជាតិ",
+    "nickname": null,
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1202,
+        "districtEn": "Doun Penh",
+        "districtKh": "ដូនពេញ",
+        "communeId": 120203,
+        "communeEn": "Chey Chummeah",
+        "communeKh": "ជ័យជំនះ"
+      },
+      "googleMap": "https://maps.app.goo.gl/eQmYjKtTYfII1G4aR",
+      "googlePlaceLink": "https://www.google.com/maps/place/National+Museum+of+Cambodia/@11.5649,104.9294,749m",
+      "coordinates": "11.5649,104.9294",
+      "centerPointNameEn": "Central Market",
+      "centerPointNameKm": "ផ្សារធំថ្មី"
+    },
+    "mainCategory": {
+      "_id": "d3d443339bd8cff158c4c1ca",
+      "nameEn": "Culture & History",
+      "nameKh": "វប្បធម៌ និងប្រវត្តិសាស្ត្រ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "71f8b0a998f3749ea8d26e6d",
+        "nameEn": "Museums",
+        "nameKh": "សារមន្ទីរ"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "fb1529c40566171e1b68bec3",
+        "nameEn": "Museum",
+        "nameKh": "សារមន្ទីរ"
+      }
+    ],
+    "typeOfFood": [],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "07bfe5fbb58290c1567768d0",
+        "nameEn": "Learning History",
+        "nameKh": "រៀនប្រវត្តិសាស្ត្រ"
+      },
+      {
+        "_id": "0f4507898dcbe86e9c30b993",
+        "nameEn": "Sightseeing",
+        "nameKh": "ការទស្សនា"
+      },
+      {
+        "_id": "f2a8a8896471ca40f98dcc16",
+        "nameEn": "Photography",
+        "nameKh": "ការថតរូប"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "a7fb95593f485a27b79dab89",
+        "nameEn": "Historic",
+        "nameKh": "បុរាណ"
+      },
+      {
+        "_id": "e3f12f63c9d1446ade4a52fa",
+        "nameEn": "Chill",
+        "nameKh": "ស្ងប់ស្ងាត់"
+      }
+    ],
+    "reviews": {
+      "star": 4.4,
+      "ratingQuantity": 0,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-83166/1200/800"
+    },
+    "distance": 1000,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP0002",
+    "currentStatus": {
+      "status": "OPEN",
+      "labelEn": "Open",
+      "labelKh": "កំពុងបើក",
+      "timeTextEn": "Closes at 17:00",
+      "timeTextKh": "បិទនៅម៉ោង 17:00"
+    }
+  },
+  {
+    "id": "655f24ddcdfc016b0a60077b",
+    "placeId": "PP1378",
+    "status": "Pending",
+    "statusReason": null,
+    "nameEn": "Freedom Park",
+    "nameKh": "សួនសេរីភាព",
+    "nickname": null,
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1201,
+        "districtEn": "Chamkar Mon",
+        "districtKh": "ចំការមន",
+        "communeId": 120102,
+        "communeEn": "Boeng Keng Kang I",
+        "communeKh": "បឹងកេងកងមួយ"
+      },
+      "googleMap": "https://maps.app.goo.gl/gFsec6CGGAQi9EUk4",
+      "googlePlaceLink": "https://www.google.com/maps/place/Freedom+Park/@11.5532,104.9296,749m",
+      "coordinates": "11.5532,104.9296",
+      "centerPointNameEn": "Central Market",
+      "centerPointNameKm": "ផ្សារធំថ្មី"
+    },
+    "mainCategory": {
+      "_id": "c07746053b1c8113013dec38",
+      "nameEn": "Attraction",
+      "nameKh": "កន្លែងដើរ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "f4609d384d33933f6686bd95",
+        "nameEn": "Fun Activities",
+        "nameKh": "សកម្មភាពសប្បាយៗ"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "1f6fa70023f422387e98e135",
+        "nameEn": "Park",
+        "nameKh": "សួនសាធារណៈ"
+      }
+    ],
+    "typeOfFood": [],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "19bad331045abe82ba53cce8",
+        "nameEn": "Walking",
+        "nameKh": "ការដើរលេង"
+      },
+      {
+        "_id": "cfd534153dfe5cb04ff3de12",
+        "nameEn": "Relaxing",
+        "nameKh": "ការសម្រាក"
+      },
+      {
+        "_id": "8a07a3d7fbc4105ff52fa7a8",
+        "nameEn": "Exercising",
+        "nameKh": "ការហាត់ប្រាណ"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "17cc72eee2fea3f03cd10296",
+        "nameEn": "Chill",
+        "nameKh": "ស្ងប់ស្ងាត់"
+      },
+      {
+        "_id": "eab17eafbe3370ab9b315f4d",
+        "nameEn": "Family Friendly",
+        "nameKh": "សមរម្យសម្រាប់គ្រួសារ"
+      }
+    ],
+    "reviews": {
+      "star": 3.9,
+      "ratingQuantity": 0,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-24582/1200/800"
+    },
+    "distance": 2028,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP0002",
+    "currentStatus": {
+      "status": "OPEN_24_7",
+      "labelEn": "Open",
+      "labelKh": "កំពុងបើក",
+      "timeTextEn": "24/7",
+      "timeTextKh": "24/7"
+    }
+  },
+  {
+    "id": "6a3d13ee4f01df5543cacd78",
+    "placeId": "PP1729",
+    "status": "Rejected",
+    "statusReason": "Duplicate place already exists",
+    "nameEn": "Phnom Penh Night Market",
+    "nameKh": "ផ្សារយប់ភ្នំពេញ",
+    "nickname": null,
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1202,
+        "districtEn": "Doun Penh",
+        "districtKh": "ដូនពេញ",
+        "communeId": 120201,
+        "communeEn": "Chaktomuk",
+        "communeKh": "ចតុមុខ"
+      },
+      "googleMap": "https://maps.app.goo.gl/8CizRUsR1S6NmMsvP",
+      "googlePlaceLink": "https://www.google.com/maps/place/Phnom+Penh+Night+Market/@11.5718,104.9223,749m",
+      "coordinates": "11.5718,104.9223",
+      "centerPointNameEn": "Wat Phnom",
+      "centerPointNameKm": "វត្តភ្នំ"
+    },
+    "mainCategory": {
+      "_id": "5a3bfd9d030c411685984196",
+      "nameEn": "Attraction",
+      "nameKh": "កន្លែងដើរ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3a1.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ferris%20wheel/3D/ferris_wheel_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "1be37c791ccda1086e7b669e",
+        "nameEn": "Fun Activities",
+        "nameKh": "សកម្មភាពសប្បាយៗ"
+      },
+      {
+        "_id": "52553c1d884580ae414a19fb",
+        "nameEn": "Markets",
+        "nameKh": "ផ្សារ"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "2a7525dc2b76aab96f03be77",
+        "nameEn": "Night Street & Market",
+        "nameKh": "ដើរលេងពេលយប់"
+      }
+    ],
+    "typeOfFood": [
+      {
+        "_id": "1ac3c890bef196a2350266d3",
+        "nameEn": "Street Food",
+        "nameKh": "អាហារតាមផ្លូវ"
+      }
+    ],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "6d240ea122158278dcecda0c",
+        "nameEn": "Eating",
+        "nameKh": "បរិភោអាហារ"
+      },
+      {
+        "_id": "30212b39929ecc0f574c949b",
+        "nameEn": "Shopping",
+        "nameKh": "ការទិញទំនិញ"
+      },
+      {
+        "_id": "04310c296b6d455786351e29",
+        "nameEn": "Cambodian Street Food Tours",
+        "nameKh": "ដំណើរចំរុះអាហារតាមផ្លូវកម្ពុជា"
+      },
+      {
+        "_id": "2836fab473926afea94bad50",
+        "nameEn": "Drinking",
+        "nameKh": "ពិសារទឹក"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "a77d8b4afeeb9f3528468220",
+        "nameEn": "Lively",
+        "nameKh": "រស់រវើក"
+      }
+    ],
+    "reviews": {
+      "star": 4.6,
+      "ratingQuantity": 0,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-76270/1200/800"
+    },
+    "distance": 6687,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP0003",
+    "currentStatus": {
+      "status": "OPEN",
+      "labelEn": "Open",
+      "labelKh": "កំពុងបើក",
+      "timeTextEn": "Closes at 23:00",
+      "timeTextKh": "បិទនៅម៉ោង 23:00"
+    }
+  },
+  {
+    "id": "8f4bc794e2cb0754e554fb17",
+    "placeId": "PP3218",
+    "status": "Approved",
+    "statusReason": null,
+    "nameEn": "Wat Botum",
+    "nameKh": "វត្តបទុមវតី",
+    "nickname": null,
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1202,
+        "districtEn": "Doun Penh",
+        "districtKh": "ដូនពេញ",
+        "communeId": 120203,
+        "communeEn": "Chey Chummeah",
+        "communeKh": "ជ័យជំនះ"
+      },
+      "googleMap": "https://maps.app.goo.gl/oqoPGXy42cOg8NqTJ",
+      "googlePlaceLink": "https://www.google.com/maps/place/Wat+Botum/@11.5586,104.9193,749m",
+      "coordinates": "11.5586,104.9193",
+      "centerPointNameEn": "Royal Palace",
+      "centerPointNameKm": "ព្រះបរមរាជវាំង"
+    },
+    "mainCategory": {
+      "_id": "5ccb28c7cbbff04e57286455",
+      "nameEn": "Culture & History",
+      "nameKh": "វប្បធម៌ និងប្រវត្តិសាស្ត្រ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3db.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Classical%20building/3D/classical_building_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "b37da3fff65d071454141585",
+        "nameEn": "Temples",
+        "nameKh": "វត្តអារាម"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "c0926eff57d4585ae27cc430",
+        "nameEn": "Pagoda",
+        "nameKh": "វត្ត"
+      }
+    ],
+    "typeOfFood": [],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "6d435f132f40ddb1d7fcb3d4",
+        "nameEn": "Worshiping",
+        "nameKh": "ការបួងសួង"
+      },
+      {
+        "_id": "8f729d860030c6adb34d88db",
+        "nameEn": "Relaxing",
+        "nameKh": "ការសម្រាក"
+      },
+      {
+        "_id": "8c6df5bf89bc437e536ca15c",
+        "nameEn": "Photography",
+        "nameKh": "ការថតរូប"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "024fd2287b21cc915fe06961",
+        "nameEn": "Chill",
+        "nameKh": "ស្ងប់ស្ងាត់"
+      },
+      {
+        "_id": "751b70528cbcc60229bb876e",
+        "nameEn": "Historic",
+        "nameKh": "បុរាណ"
+      }
+    ],
+    "reviews": {
+      "star": 4.7,
+      "ratingQuantity": 0,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-34224/1200/800"
+    },
+    "distance": 2917,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP0001",
+    "currentStatus": {
+      "status": "CLOSED",
+      "labelEn": "Closed",
+      "labelKh": "បានបិទ",
+      "timeTextEn": "Opens at 06:00",
+      "timeTextKh": "បើកនៅម៉ោង 06:00"
+    }
+  },
+  {
+    "id": "9a388ecf7aee0f382c77adb0",
+    "placeId": "PP2970",
+    "status": "Approved",
+    "statusReason": null,
+    "nameEn": "Brown Coffee Sisowath",
+    "nameKh": "ប្រោន កាហ្វេ សុីសុវត្ថិ",
+    "nickname": null,
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1202,
+        "districtEn": "Doun Penh",
+        "districtKh": "ដូនពេញ",
+        "communeId": 120201,
+        "communeEn": "Chaktomuk",
+        "communeKh": "ចតុមុខ"
+      },
+      "googleMap": "https://maps.app.goo.gl/pfPYe5Dv3q6Q4EmT2",
+      "googlePlaceLink": "https://www.google.com/maps/place/Brown+Coffee+Sisowath/@11.564,104.9322,749m",
+      "coordinates": "11.564,104.9322",
+      "centerPointNameEn": "Independence Monument",
+      "centerPointNameKm": "វិមានឯករាជ្យ"
+    },
+    "mainCategory": {
+      "_id": "6767b4332f01fbaf8f58c741",
+      "nameEn": "Food & Drink",
+      "nameKh": "អាហារ និងភេសជ្ជៈ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f35c.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f35c.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f35c.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f35c.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Steaming%20bowl/3D/steaming_bowl_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Steaming%20bowl/3D/steaming_bowl_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Steaming%20bowl/3D/steaming_bowl_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Steaming%20bowl/3D/steaming_bowl_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "df1bc5e3ea006c3ab85878fa",
+        "nameEn": "Cafes",
+        "nameKh": "ហាងកាហ្វេ"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "b5fd6dbbc8e547387dc644f0",
+        "nameEn": "Coffee Shop",
+        "nameKh": "ហាងកាហ្វេ"
+      }
+    ],
+    "typeOfFood": [
+      {
+        "_id": "5df4af981c35168f3ea8bb8b",
+        "nameEn": "Coffee & Tea",
+        "nameKh": "កាហ្វេ និងតែ"
+      },
+      {
+        "_id": "0d3b659bafe2c9e45adc225a",
+        "nameEn": "Desserts",
+        "nameKh": "បង្អែម"
+      }
+    ],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "7aa98c8ebed550478265c332",
+        "nameEn": "Cafe Hopping",
+        "nameKh": "ដើរហាងកាហ្វេ"
+      },
+      {
+        "_id": "f10c23842c9779e44501bafe",
+        "nameEn": "Eating",
+        "nameKh": "បរិភោអាហារ"
+      },
+      {
+        "_id": "8e45ed9bf72e9bd849004b9f",
+        "nameEn": "Relaxing",
+        "nameKh": "ការសម្រាក"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "0ff90d970b6ddc75cc782d78",
+        "nameEn": "Chill",
+        "nameKh": "ស្ងប់ស្ងាត់"
+      },
+      {
+        "_id": "98d625493ee8f6a041053984",
+        "nameEn": "Modern",
+        "nameKh": "ទំនើប"
+      }
+    ],
+    "reviews": {
+      "star": 4.5,
+      "ratingQuantity": 0,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-30515/1200/800"
+    },
+    "distance": 1527,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP3350",
+    "currentStatus": {
+      "status": "OPEN",
+      "labelEn": "Open",
+      "labelKh": "កំពុងបើក",
+      "timeTextEn": "Closes at 22:00",
+      "timeTextKh": "បិទនៅម៉ោង 22:00"
+    }
+  },
+  {
+    "id": "d9fbe1a2418c2f568c037ce7",
+    "placeId": "PP3121",
+    "status": "Pending",
+    "statusReason": null,
+    "nameEn": "Sovanna Khmer Restaurant",
+    "nameKh": "ភោជនីយដ្ឋានខ្មែរ សុវណ្ណា",
+    "nickname": null,
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1204,
+        "districtEn": "Tuol Kouk",
+        "districtKh": "ទួលគោក",
+        "communeId": 120401,
+        "communeEn": "Boeng Kak I",
+        "communeKh": "បឹងកក់មួយ"
+      },
+      "googleMap": "https://maps.app.goo.gl/mTfPmy76jTUIhDswd",
+      "googlePlaceLink": "https://www.google.com/maps/place/Sovanna+Khmer+Restaurant/@11.5667,104.8993,749m",
+      "coordinates": "11.5667,104.8993",
+      "centerPointNameEn": "Wat Phnom",
+      "centerPointNameKm": "វត្តភ្នំ"
+    },
+    "mainCategory": {
+      "_id": "637da0583c701f4b275f2a11",
+      "nameEn": "Food & Drink",
+      "nameKh": "អាហារ និងភេសជ្ជៈ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f35c.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f35c.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f35c.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f35c.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Steaming%20bowl/3D/steaming_bowl_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Steaming%20bowl/3D/steaming_bowl_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Steaming%20bowl/3D/steaming_bowl_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Steaming%20bowl/3D/steaming_bowl_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "b434f7abe60cb481fe9f65ba",
+        "nameEn": "Restaurants",
+        "nameKh": "ភោជនីយដ្ឋាន"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "e8524e98be0c50b7a2c6f49a",
+        "nameEn": "Khmer Restaurant",
+        "nameKh": "ភោជនីយដ្ឋានខ្មែរ"
+      }
+    ],
+    "typeOfFood": [
+      {
+        "_id": "da332145163f631cf81b7206",
+        "nameEn": "Khmer Cuisine",
+        "nameKh": "ម្ហូបខ្មែរ"
+      },
+      {
+        "_id": "f2e1bdb1812926337c6675d3",
+        "nameEn": "Noodles",
+        "nameKh": "មី"
+      }
+    ],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "bed355ca5ebaabdda76c8bee",
+        "nameEn": "Eating",
+        "nameKh": "បរិភោអាហារ"
+      },
+      {
+        "_id": "c0190490976a08431eb448b7",
+        "nameEn": "Party",
+        "nameKh": "ជប់លៀង"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "7892c62af5f391c21abdd370",
+        "nameEn": "Lively",
+        "nameKh": "រស់រវើក"
+      },
+      {
+        "_id": "c191a4a741ce27d9c44a2f1c",
+        "nameEn": "Family Friendly",
+        "nameKh": "សមរម្យសម្រាប់គ្រួសារ"
+      }
+    ],
+    "reviews": {
+      "star": 4.1,
+      "ratingQuantity": 413,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-56950/1200/800"
+    },
+    "distance": 2186,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP0003",
+    "currentStatus": {
+      "status": "OPEN",
+      "labelEn": "Open",
+      "labelKh": "កំពុងបើក",
+      "timeTextEn": "Closes at 22:00",
+      "timeTextKh": "បិទនៅម៉ោង 22:00"
+    }
+  },
+  {
+    "id": "fc67728da23ddbb6ab095be4",
+    "placeId": "PP1904",
+    "status": "Approved",
+    "statusReason": null,
+    "nameEn": "Orussey Market",
+    "nameKh": "ផ្សារអូរឫស្សី",
+    "nickname": null,
+    "address": {
+      "location": {
+        "provinceId": 12,
+        "provinceEn": "Phnom Penh",
+        "provinceKh": "ភ្នំពេញ",
+        "districtId": 1203,
+        "districtEn": "Prampir Meakkakra",
+        "districtKh": "ប្រាំពីរមករា",
+        "communeId": 120304,
+        "communeEn": "Phsar Depou I",
+        "communeKh": "ផ្សារដេប៉ូមួយ"
+      },
+      "googleMap": "https://maps.app.goo.gl/5oQjTfTpMjZrvXsDu",
+      "googlePlaceLink": "https://www.google.com/maps/place/Orussey+Market/@11.5545,104.9167,749m",
+      "coordinates": "11.5545,104.9167",
+      "centerPointNameEn": "Wat Phnom",
+      "centerPointNameKm": "វត្តភ្នំ"
+    },
+    "mainCategory": {
+      "_id": "668f40c18519681e02c8b309",
+      "nameEn": "Shopping",
+      "nameKh": "ទិញទំនិញ",
+      "icon2d": {
+        "original": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png",
+        "small": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png",
+        "medium": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png",
+        "large": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6cd.png"
+      },
+      "icon3d": {
+        "small": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png",
+        "large": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png",
+        "original": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png",
+        "medium": "https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Shopping%20bags/3D/shopping_bags_3d.png"
+      }
+    },
+    "subCategory": [
+      {
+        "_id": "c7c3af256e0179afc50bbb97",
+        "nameEn": "Markets",
+        "nameKh": "ផ្សារ"
+      }
+    ],
+    "typeOfPlace": [
+      {
+        "_id": "818c0874ac42c7d74d9ae464",
+        "nameEn": "Traditional Market",
+        "nameKh": "ផ្សារប្រពៃណី"
+      }
+    ],
+    "typeOfFood": [
+      {
+        "_id": "6494d45a235a40add9e84634",
+        "nameEn": "Street Food",
+        "nameKh": "អាហារតាមផ្លូវ"
+      }
+    ],
+    "keyword": [],
+    "activity": [
+      {
+        "_id": "5087770b2f4fb5cff45671d0",
+        "nameEn": "Shopping",
+        "nameKh": "ការទិញទំនិញ"
+      },
+      {
+        "_id": "8d76625efae7dc1cac13ee17",
+        "nameEn": "Eating",
+        "nameKh": "បរិភោអាហារ"
+      }
+    ],
+    "vibe": [
+      {
+        "_id": "c1c169ec99e5d914ee2354cd",
+        "nameEn": "Lively",
+        "nameKh": "រស់រវើក"
+      }
+    ],
+    "reviews": {
+      "star": 4.1,
+      "ratingQuantity": 0,
+      "source": "google",
+      "comments": null
+    },
+    "cover": {
+      "type": "image",
+      "url": "https://picsum.photos/seed/place-59465/1200/800"
+    },
+    "distance": 3358,
+    "distanceOrigin": "place",
+    "originPlaceId": "PP0003",
+    "currentStatus": {
+      "status": "OPEN",
+      "labelEn": "Open",
+      "labelKh": "កំពុងបើក",
+      "timeTextEn": "Closes at 18:00",
+      "timeTextKh": "បិទនៅម៉ោង 18:00"
+    }
+  }
+]

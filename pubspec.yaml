@@ -1,0 +1,220 @@
+name: travel_project
+description: "A new Flutter project."
+
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # firebase service
+  firebase_core: ^5.3.0
+  
+  google_sign_in: ^7.2.0
+  sign_in_with_apple: ^8.1.0
+
+  # notification
+  firebase_messaging: ^17.2.0
+  flutter_local_notifications: ^23.2.0
+  app_badge_plus: ^1.4.0
+
+  # state management
+  get: ^4.7.2
+
+  # server connection
+  dio: ^5.9.1
+
+  # API logger
+  pretty_dio_logger: ^1.4.0
+
+  # storage & cache
+  shared_preferences: ^2.5.6
+  flutter_cache_manager: ^3.4.1
+  flutter_secure_storage: ^11.2.0
+
+  # date utils
+  intl: ^0.20.2
+  scroll_datetime_picker: ^0.2.2
+
+  # sync tab with vertical scrollable content
+  scroll_to_index: ^3.0.1
+  scroll_spy: ^0.2.7
+
+  # detect widget's visibility
+  visibility_detector: ^0.4.0+2
+
+  # map & location
+  # google_maps_flutter: ^2.14.2
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+  widget_to_marker: ^1.0.6
+  maplibre_gl: ^0.28.1
+
+  # video utils
+  video_player: ^2.11.0
+  cached_video_player_plus: ^4.1.0
+  get_thumbnail_video: ^0.7.3
+  video_trimmer: ^5.0.0
+
+  # image utils
+  # cached_network_image: ^3.4.1
+  cached_network_image_ce: ^4.8.0
+  photo_view: ^0.15.0
+  photo_manager: ^3.11.0
+  photo_manager_image_provider: ^2.2.0
+  image_picker: ^1.1.2
+  custom_image_crop: ^0.0.13
+  flutter_image_compress: ^2.5.0
+  # pro_image_editor: ^13.0.0
+
+  # audio
+  just_audio: ^0.10.5
+  record: ^6.2.1
+
+  # path provider
+  path_provider: ^2.1.5
+
+  # auth OTP widget
+  pinput: ^6.0.2
+
+  # loader
+  shimmer: ^3.0.0
+
+  # alert
+  fluttertoast: ^9.0.0
+
+  # text utils
+  substring_highlight: ^1.0.33
+
+  # refresh
+  custom_refresh_indicator: ^4.0.1
+
+  # handling list of feeds in Home Screen
+  extended_nested_scroll_view: ^6.2.1
+
+  # web helper
+  flutter_widget_from_html_core: ^0.17.3
+  flutter_inappwebview: ^6.1.5
+
+  # size utils (aspect ratio ...)
+  fraction: ^5.0.5
+
+  # url util
+  url_launcher: ^6.3.2
+
+  # mention or tag textfield (comment, description or caption in moment)
+  mention_tag_text_field: ^0.0.9
+
+  # enviroment configuration
+  envied: ^1.3.9
+
+  # image slider
+  carousel_slider: ^5.0.0
+
+  # svg renderer
+  flutter_svg: ^2.0.16
+
+  # toggle (collapse or expand) widget
+  expandable: ^5.0.1
+
+  # animation effect widget's extension
+  flutter_animate: ^4.5.2
+
+  # toggle pin bar
+  flutter_sticky_header: ^0.8.0
+
+  # grid layout
+  flutter_staggered_grid_view: ^0.7.0
+  flutter_reorderable_grid_view: ^5.5.2
+
+  # badge widget in internal app
+  badges: ^3.1.2
+
+  # dot (_ _ _) border for container
+  dotted_border: ^3.1.0
+
+  # display gradient backgroud for app bar
+  flutter_gradient_app_bar_plus: ^0.4.5
+
+
+  # animation renderer (icon...)
+  lottie: ^3.3.3
+  # dotlottie_flutter: ^0.1.4
+
+  # pagination
+  infinite_scroll_pagination: ^5.1.1
+
+  # spacer : use it instead of SizedBox space
+  gap: ^3.0.1
+
+
+  # device utils
+  device_info_plus: ^13.2.0
+
+  # app's infomation
+  package_info_plus: ^10.2.1
+
+  # emoji picker: use it to show emoji picker in chat screen
+  emoji_picker_flutter: ^4.4.0
+
+  # file picker: use it to pick file in chat screen
+  file_picker: ^12.2.0
+  
+  # open downloaded chat documents with the platform's installed apps
+  open_filex: ^4.7.0
+
+  # copy chat images, videos, and documents as rich clipboard data
+  clipboard: ^3.0.14
+  pasteboard: ^0.5.0
+
+  camera: ^0.12.0+2
+
+  # ID generator
+  uuid: ^4.7.0
+  
+  # Media saver
+  gal: ^3.0.2
+
+dependency_overrides:
+  # google_sign_in_android: 7.2.11
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+
+  flutter_lints: ^4.0.0
+  shared_preferences_platform_interface: ^2.4.2
+  build_runner: ^2.15.1
+  envied_generator: ^1.3.9
+  
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/image/
+    - assets/image/review/
+    - assets/svg/
+    - assets/gif/
+    - assets/font/
+    - assets/lottie/
+    - assets/videos/
+    - assets/map_libre/
+    - assets/mock/
+
+  fonts:
+    - family: kantumruy_pro
+      fonts:
+        - asset: assets/font/kantumruy_pro.ttf
+        - asset: assets/font/kantumruy_pro_bold.ttf
+          weight: 600
